@@ -28,7 +28,7 @@
 
 - **[Draveir](https://github.com/felexel25/draveir)**: sitio donde publico mis novelas, con catálogo por sagas y capítulos que se liberan en una fecha programada. Astro, TypeScript y Cloudflare Pages.
 - **[Portafolio](https://github.com/felexel25/felexel25.github.io)**: mi sitio personal, con un cielo interactivo en canvas. Astro y GitHub Pages.
-- **Tarsis**: aventura de texto ambientada en una estación espacial entre Ceres y Marte. En desarrollo.
+- **[Tarsis](https://felexel25.github.io/js-p1-juegotexto/)**: aventura de texto en una estación espacial entre Ceres y Marte. Treinta minutos de oxígeno, siete pistas y cinco finales. JavaScript sin dependencias.
 
 ## Escritura
 
