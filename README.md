@@ -37,4 +37,4 @@ capítulos en **[draveir.com](https://draveir.com)**.
 
 <br>
 
-<div align="center"><sub>✦ En el lugar donde brillan las estrellas.</sub></div>
+<div align="center"><sub>✦ En el lugar donde brillan las estrellas.<br>Desde Panamá</sub></div>
